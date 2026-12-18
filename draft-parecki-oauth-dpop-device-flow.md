@@ -44,6 +44,7 @@ normative:
   RFC8628:
   RFC9449:
   RFC9700:
+  RFC10027:
 
 informative:
   RFC9126:
@@ -192,6 +193,9 @@ All security considerations from {{RFC9449}} apply, including those
 regarding DPoP proof replay, nonce usage, signature algorithms, and the
 need to protect the private key on the client device.
 
+## Cross-Device Consent Phishing
+
+This specification does not prevent cross-device consent phishing attacks and should be used in conjunction with additional mitigations as described in {{RFC10027}}.
 
 # IANA Considerations
 
