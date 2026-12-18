@@ -208,8 +208,8 @@ This document has no IANA actions.
 # Acknowledgments
 {:numbered="false"}
 
-The authors would like to thank Emelia Smith for her reply on
-social media suggesting that this document should exist.
+The authors would like to thank the following individuals for their contributions:
+Filip Skokan, Pieter Kasselman.
 
 
 # Document History
