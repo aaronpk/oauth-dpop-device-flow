@@ -25,9 +25,15 @@ venue:
 
 author:
  -
+    fullname: Emelia Smith
+    organization: independent
+    email: emelia@brandedcode.com
+    uri: https://thisismissem.social
+ -
     fullname: Aaron Parecki
     organization: Okta
     email: aaron@parecki.com
+    uri: https://aaronparecki.com
  -
     fullname: Brian Campbell
     organization: Ping Identity
