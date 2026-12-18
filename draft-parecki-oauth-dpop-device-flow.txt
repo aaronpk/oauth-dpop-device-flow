@@ -85,6 +85,7 @@ Table of Contents
      4.1.  Device Code Binding
      4.2.  Client Impersonation
      4.3.  General DPoP Considerations
+     4.4.  Cross-Device Consent Phishing
    5.  IANA Considerations
    6.  References
      6.1.  Normative References
@@ -236,6 +237,12 @@ Table of Contents
    regarding DPoP proof replay, nonce usage, signature algorithms, and
    the need to protect the private key on the client device.
 
+4.4.  Cross-Device Consent Phishing
+
+   This specification does not prevent cross-device consent phishing
+   attacks and should be used in conjunction with additional mitigations
+   as described in [RFC10027].
+
 5.  IANA Considerations
 
    This document has no IANA actions.
@@ -271,6 +278,11 @@ Table of Contents
               "Best Current Practice for OAuth 2.0 Security", BCP 240,
               RFC 9700, DOI 10.17487/RFC9700, January 2025,
               <https://www.rfc-editor.org/rfc/rfc9700>.
+
+   [RFC10027] Kasselman, P., Fett, D., and F. Skokan, "Best Current
+              Practice for Security of Cross-Device Flows", BCP 247,
+              RFC 10027, DOI 10.17487/RFC10027, August 2026,
+              <https://www.rfc-editor.org/rfc/rfc10027>.
 
 6.2.  Informative References
 
