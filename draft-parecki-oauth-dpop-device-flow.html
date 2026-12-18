@@ -1342,7 +1342,8 @@ authorization server issues an access token and an optional refresh
 token. The issued access token <span class="bcp14">MUST</span> be bound to the DPoP public key,
 and the access token response <span class="bcp14">MUST</span> include <code>"token_type": "DPoP"</code>`, as
 specified in Section 5 of <span>[<a href="#RFC9449" class="cite xref">RFC9449</a>]</span>.<a href="#section-3.2-5" class="pilcrow">¶</a></p>
-<p id="section-3.2-6">Any issued refresh token <span class="bcp14">MUST</span> also be bound to the same DPoP public key.<a href="#section-3.2-6" class="pilcrow">¶</a></p>
+<p id="section-3.2-6">Refresh tokens issued to public clients <span class="bcp14">MUST</span> also be bound to the same
+DPoP public key, as specified in Section 5 of <span>[<a href="#RFC9449" class="cite xref">RFC9449</a>]</span>.<a href="#section-3.2-6" class="pilcrow">¶</a></p>
 </section>
 </div>
 </section>
