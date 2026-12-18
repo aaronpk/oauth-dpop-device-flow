@@ -2,11 +2,13 @@
 
 
 
-Web Authorization Protocol                                    A. Parecki
-Internet-Draft                                                      Okta
-Intended status: Standards Track                             B. Campbell
-Expires: 24 March 2026                                     Ping Identity
-                                                       20 September 2025
+Web Authorization Protocol                                      E. Smith
+Internet-Draft                                               independent
+Intended status: Standards Track                              A. Parecki
+Expires: 21 June 2027                                               Okta
+                                                             B. Campbell
+                                                           Ping Identity
+                                                        18 December 2026
 
 
            DPoP for the OAuth 2.0 Device Authorization Grant
@@ -56,11 +58,11 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 24 March 2026.
+   This Internet-Draft will expire on 21 June 2027.
 
 Copyright Notice
 
-   Copyright (c) 2025 IETF Trust and the persons identified as the
+   Copyright (c) 2026 IETF Trust and the persons identified as the
    document authors.  All rights reserved.
 
    This document is subject to BCP 78 and the IETF Trust's Legal
@@ -292,9 +294,16 @@ Document History
 
 Authors' Addresses
 
+   Emelia Smith
+   independent
+   Email: emelia@brandedcode.com
+   URI:   https://thisismissem.social
+
+
    Aaron Parecki
    Okta
    Email: aaron@parecki.com
+   URI:   https://aaronparecki.com
 
 
    Brian Campbell
